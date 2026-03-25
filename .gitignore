@@ -1,0 +1,15 @@
+.idea/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+
+.ipynb_checkpoints/
+
+correct_data.pkl
+uncert_data.pkl
+error_data.pkl
+corrects_data.pkl
+stage3_uncert_data.pkl
+stage3_error_data.pkl
